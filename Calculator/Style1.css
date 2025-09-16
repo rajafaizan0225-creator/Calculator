@@ -1,0 +1,72 @@
+﻿body {
+    background-color: #343a40;
+}   
+h1 {
+    color: white;
+    text-align: center;
+    font-family: Verdana;
+}
+.logo {
+    display: block;
+    margin: 0px auto;
+    text-align: center;
+}
+.calculator {
+    text-align: center;
+    padding: 10px;
+    font-family: Verdana;
+    border: solid 4px;
+    width: 300px;
+    border-radius: 15px;
+    margin: 0 auto;
+    background-color: #354f52;
+    height: 400px;
+}
+input {
+    background: transparent;
+    padding: 5px;
+    margin: 0px auto;
+    height: 50px;
+    width: 270px;
+    font-size: 20px;
+    text-align: right;
+    color: white;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+input::placeholder{
+    color:white;
+}
+button {
+    padding: 10px;
+    margin: 5px;
+    background: #52796f;
+    border-radius: 10px;
+    height: 55px;
+    width: 55px;
+    font-size: 15px;
+    cursor: pointer;
+    font-family: Verdana;
+    color: white;
+}
+.equalto{
+    background:#ff6a00;
+    color:black;
+}
+button:active {
+    transform: scale(0.95);
+    background: #2d4d3a;
+}
+
+.equalto:active {
+    background: #d9480f;
+}
+button:hover {
+    background: #3a5a40;
+    transform: scale(1.05);
+    transition: 0.2s;
+}
+
+.equalto:hover {
+    background: #e85d04;
+}
